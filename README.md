@@ -21,19 +21,6 @@
 
 ---
 
-## 專案架構
-
-```
-.
-├── Training/
-│   ├── 人物一訓練照片
-│   ├── 人物二訓練照片
-│   └── 人物三訓練照片
-├── face.yml                          # 訓練完成的人臉模型
-├── haarcascade_frontalface_default.xml
-├── FaceRecognition.py
-└── README.md
-```
 
 程式主要分為四個部分：
 
